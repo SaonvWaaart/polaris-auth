@@ -1,0 +1,17 @@
+{
+  "name": "polaris-auth",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "start": "node app.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@simplewebauthn/browser": "13.3.0",
+    "@simplewebauthn/server": "13.3.2"
+  },
+  "license": "MIT"
+}
